@@ -1,0 +1,39 @@
+/* Google Fonts must come before any other CSS rules */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-nunito: 'Nunito', sans-serif;
+}
+
+body {
+  font-family: var(--font-nunito), system-ui, sans-serif;
+  background-color: #fdf8f0;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-orange-500 hover:bg-orange-600 active:bg-orange-700 text-white font-bold py-3 px-6 rounded-2xl text-lg transition-all duration-150 shadow-md hover:shadow-lg active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply bg-white hover:bg-orange-50 border-2 border-orange-300 text-orange-700 font-bold py-3 px-6 rounded-2xl text-lg transition-all duration-150 shadow-sm hover:shadow active:scale-95;
+  }
+  .btn-danger {
+    @apply bg-red-100 hover:bg-red-200 border-2 border-red-300 text-red-700 font-bold py-3 px-6 rounded-2xl text-lg transition-all duration-150 active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed disabled:pointer-events-none;
+  }
+  .btn-success {
+    @apply bg-green-500 hover:bg-green-600 active:bg-green-700 text-white font-bold py-3 px-6 rounded-2xl text-lg transition-all duration-150 shadow-md hover:shadow-lg active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .card {
+    @apply bg-white rounded-3xl shadow-md p-6 border border-orange-100;
+  }
+  .input-field {
+    @apply w-full border-2 border-orange-200 rounded-2xl px-4 py-3 text-lg focus:outline-none focus:border-orange-400 focus:ring-2 focus:ring-orange-100 bg-white transition-all;
+  }
+  .label {
+    @apply block text-base font-semibold text-gray-700 mb-1;
+  }
+}
